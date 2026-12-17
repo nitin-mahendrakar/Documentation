@@ -166,7 +166,8 @@
 
             for string = $eq, $ne
             for number = $gt,$gte,$lt,$lte
-"n
+
+            
             [ how to use ]
             db.user.find({ <field>: { <$selector> : <value> } })
         
@@ -265,7 +266,7 @@
 
 
 
-    [ Update ] = (updateOne,O)
+[ Update ] = (updateOne,O)
 
     Update one and updateMany Return:
      {
