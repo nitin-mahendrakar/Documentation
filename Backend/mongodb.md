@@ -145,7 +145,7 @@
                 ]
             }
 
-    [ Read Operations ] (find, findOne)
+[ Read Operations ] (find, findOne)
 
         [ Returns ]
             find() kuch bhi match nahi huva to = []
