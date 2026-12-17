@@ -267,6 +267,15 @@
 
     [ Update ] = (updateOne,O)
 
+    Update one and updateMany Return:
+     {
+      acknowledged: true,
+      matchedCount: 5,   // filter se kitne mile
+      modifiedCount: 3,  // kitne actually change hue
+      upsertedCount: 0,  // kitne naye insert hue
+      upsertedId: null   // naye doc ki _id
+      }
+
         db.user.update()
 
         
