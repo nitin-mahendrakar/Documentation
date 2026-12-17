@@ -148,7 +148,7 @@
     [ Read Operations ] (find, findOne)
 
         [ Returns ]
-            find() kuch bhi match nahi huva to = ""
+            find() kuch bhi match nahi huva to = []
             findOne() kuch bhi match nahi huva to = null;
 
         db.collection.find(query,projection)
