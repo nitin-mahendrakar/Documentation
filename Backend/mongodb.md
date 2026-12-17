@@ -431,8 +431,7 @@
 
 
 
+[ Delete Operations ]
 
-    [ Indexs ]
+deleteOne() = { acknowledged: true, deletedCount: 0 or any_number}
 
-
-        db
