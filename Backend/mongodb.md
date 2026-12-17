@@ -430,8 +430,6 @@
 
 
 
-
-[ Delete Operations ]
-
-deleteOne() = { acknowledged: true, deletedCount: 0 or any_number}
+[ Delete Operations ] ( DeleteOne )
+    deleteOne() = { acknowledged: true, deletedCount: 0 or any_number}
 
